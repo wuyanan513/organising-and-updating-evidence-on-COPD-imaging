@@ -1,0 +1,11 @@
+finding_id,article_id,pmid,doi,evidence_span_id,source_section,source_sentence_index,machine_imaging_domains,machine_outcomes,relation_support,source_match
+FIND_053c67db29773bf5,PMID:33971144.0,33971144,10.1016/j.chest.2021.04.066,SPAN_528002d16707f1bf,abstract,11,emphysema|lung_function_surrogate,copd_severity|lung_function,Partial,Matches
+FIND_07f99c15c063c8b5,PMID:42226013.0,42226013,10.1093/annalsats/aaoag143,SPAN_6873ddeea53d5865,abstract,15,emphysema|airway|small_airway_function|lung_function_surrogate,copd_severity|lung_function,Partial,Matches
+FIND_0cb3b24bc41060ee,PMID:23971478.0,23971478,10.2214/ajr.12.10102,SPAN_28bf866b4fbb66cc,abstract,12,airway|lung_function_surrogate,lung_function,Supported,Matches
+FIND_614f6836b2da93f9,PMID:36871841.0,36871841,10.1016/j.chest.2023.02.044,SPAN_a37406224d4cee3d,abstract,6,airway,copd_diagnosis,Unsupported,Matches
+FIND_7c85a5ddfdaedbd6,PMID:24818955.0,24818955,10.1007/s00408-014-9594-5,SPAN_7b18d63fc72da84d,abstract,9,emphysema,,Supported,Matches
+FIND_95b8b67347c30087,PMID:37963303.0,37963303,10.15326/jcopdf.2023.0423,SPAN_f436bb44428e29bc,abstract,14,outcomes_prognosis,exacerbation,Supported,Matches
+FIND_9d03136f380d1930,PMID:42011991.0,42011991,10.1097/scs.0000000000012782,SPAN_1285ec8051595d0b,abstract,7,emphysema,treatment_response,Unsupported,Matches
+FIND_aa85bd8e79ec93e8,PMID:25101718.0,25101718,10.1165/rcmb.2014-0210oc,SPAN_cb18ab33bb8c0ba2,abstract,1,pulmonary_vascular,cardiovascular,Unsupported,Matches
+FIND_b966d0025ae3ba1f,PMID:39118669.0,39118669,10.3389/fmed.2024.1434772,SPAN_ab6de319330bd1ae,abstract,3,airway,copd_diagnosis|exercise_symptoms_qol,Unsupported,Matches
+FIND_f25cf8fe38c74e74,PMID:24297576.0,24297576,10.1007/s11547-013-0318-3,SPAN_ce11255bdcb2da0c,abstract,10,airway,copd_severity,Partial,Matches

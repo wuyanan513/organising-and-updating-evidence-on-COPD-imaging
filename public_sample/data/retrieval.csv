@@ -1,0 +1,11 @@
+question_id,retriever,rank_depth,known_relevant_at_k,unjudgeable_at_k,known_relevant_in_judged_pool,precision_lower,precision_upper,judged_pool_recall
+E1Q015,bm25_dense_rrf,5,5,0,7,1.0,1.0,0.7142857142857143
+E1Q207,bm25_dense_rrf,5,5,0,11,1.0,1.0,0.45454545454545453
+E1Q144,community_guided,5,1,0,8,0.2,0.2,0.125
+E1Q227,community_guided,5,3,0,8,0.6,0.6,0.375
+E1Q062,bm25,5,2,0,6,0.4,0.4,0.3333333333333333
+E1Q251,bm25,5,2,0,5,0.4,0.4,0.4
+E1Q135,bm25_dense_rrf,5,5,0,11,1.0,1.0,0.45454545454545453
+E1Q234,bm25_dense_rrf,5,3,0,11,0.6,0.6,0.2727272727272727
+E1Q041,community_guided,5,4,0,7,0.8,0.8,0.5714285714285714
+E1Q034,community_guided,5,3,0,15,0.6,0.6,0.2

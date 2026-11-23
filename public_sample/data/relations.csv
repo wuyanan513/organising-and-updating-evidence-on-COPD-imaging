@@ -1,0 +1,11 @@
+sentence_id,pmid,source_sentence_index,source_char_start,source_char_end,human_relation,human_type_codes,qwen_prediction,biobert_d_present_runs,biobert_d_total_runs,cue_prediction
+E2S0019,33014770,13,1956,2059,Present,T3,Absent,20,25,Present
+E2S0031,42645341,15,1927,2091,Present,T3,Present,7,25,Absent
+E2S0163,35284280,15,2054,2207,Present,T1|T4,Present,24,25,Absent
+E2S0262,41342173,7,967,1212,Present,T4,Absent,25,25,Absent
+E2S0026,36629228,3,278,346,Absent,T0,Absent,0,25,Absent
+E2S0205,40790978,4,442,853,Absent,T0,Absent,1,25,Absent
+E2S0036,39624152,11,991,1224,Absent,T0,Present,25,25,Absent
+E2S0077,40831467,13,2482,2677,Uncertain,TU,Present,25,25,Absent
+E2S0254,35282064,9,1350,1617,Uncertain,TU,Absent,25,25,Present
+E2S0303,42479188,8,1095,1303,Uncertain,TU,Present,25,25,Absent

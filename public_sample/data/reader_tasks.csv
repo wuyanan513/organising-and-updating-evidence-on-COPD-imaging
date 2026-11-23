@@ -1,0 +1,11 @@
+task_id,task_type,graph_assigned,graph_correct,table_assigned,table_correct
+E3F05,evidence_verification,20,16,20,17
+E3F08,evidence_verification,20,17,20,17
+E3F13,evidence_verification,20,17,20,12
+E3F16,evidence_verification,20,11,20,14
+E3F09,change_identification,20,16,20,15
+E3F10,change_identification,20,16,20,19
+E3F12,change_identification,20,19,20,17
+E3F17,change_identification,20,17,20,18
+E3F02,source_identification,20,13,20,15
+E3F04,source_identification,20,17,20,16
