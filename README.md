@@ -1,6 +1,6 @@
 # COPD imaging evidence graph: coded analysis materials
 
-These study-level materials support statistical reproduction from frozen identifiers, decisions, ratings or predictions. Use Python 3.12 and the dependencies in requirements.txt (NumPy 2.3.5 and pandas 3.0.1). Run `python run_checks.py --out ../analysis_results_local` from this directory. Each component explains its inputs, unit of analysis and scope.
+These study-level materials support statistical reproduction from frozen identifiers, decisions, ratings or predictions. Use Python 3.12 and the dependencies in requirements.txt (NumPy 2.3.5 and pandas 3.0.1). Each component explains its inputs, unit of analysis and scope.
 
 | Directory | What it supports |
 |---|---|
