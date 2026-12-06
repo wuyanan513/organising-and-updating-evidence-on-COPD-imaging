@@ -1,0 +1,31 @@
+question_id,preferred_methods
+Q001,Vector RAG
+Q002,hybrid
+Q003,bm25|hybrid
+Q004,KG-Community GraphRAG|Vector RAG
+Q005,KG-Community GraphRAG
+Q006,Vector RAG
+Q007,hybrid
+Q008,graph
+Q009,KG-Community GraphRAG
+Q010,Vector RAG
+Q011,hybrid
+Q012,Vector RAG
+Q013,graph
+Q014,hybrid
+Q015,hybrid
+Q016,bm25
+Q017,bm25|graph
+Q018,bm25
+Q019,bm25
+Q020,graph
+Q021,KG-Community GraphRAG
+Q022,Vector RAG
+Q023,graph
+Q024,KG-Community GraphRAG|Vector RAG|bm25|graph|hybrid
+Q025,KG-Community GraphRAG|Vector RAG|graph
+Q026,KG-Community GraphRAG|Vector RAG|bm25|hybrid
+Q027,KG-Community GraphRAG|Vector RAG|bm25|graph
+Q028,KG-Community GraphRAG|Vector RAG|bm25|graph
+Q029,graph
+Q030,bm25|graph|hybrid

@@ -1,0 +1,20 @@
+{
+  "pubmed": {
+    "run_id": "pubmed_20260727T010056Z",
+    "query": "( \"Pulmonary Disease, Chronic Obstructive\"[Mesh] OR COPD[tiab] OR \"chronic obstructive pulmonary disease\"[tiab] OR emphysema[tiab] OR PRISm[tiab] OR \"preserved ratio impaired spirometry\"[tiab] ) AND ( \"Tomography, X-Ray Computed\"[Mesh] OR \"computed tomography\"[tiab] OR \"chest CT\"[tiab] OR \"thoracic CT\"[tiab] OR HRCT[tiab] OR LDCT[tiab] OR \"low-dose CT\"[tiab] OR \"inspiratory CT\"[tiab] OR \"expiratory CT\"[tiab] OR \"noncontrast CT\"[tiab] ) AND ( \"Artificial Intelligence\"[Mesh] OR \"Machine Learning\"[Mesh] OR \"Deep Learning\"[Mesh] OR \"artificial intelligence\"[tiab] OR \"machine learning\"[tiab] OR \"deep learning\"[tiab] OR \"neural network*\"[tiab] OR radiomic*[tiab] OR texture[tiab] OR segment*[tiab] OR quantif*[tiab] OR automat*[tiab] OR densitometr*[tiab] OR \"parametric response map*\"[tiab] OR \"functional small airway disease\"[tiab] OR \"air trapping\"[tiab] OR airway*[tiab] OR vessel*[tiab] OR vascular*[tiab] OR emphysema[tiab] OR \"body composition\"[tiab] OR sarcopenia[tiab] OR osteoporosis[tiab] OR \"coronary calcium\"[tiab] )",
+    "record_count_search": 7578,
+    "record_count_parsed": 7575
+  },
+  "openalex": {
+    "run_id": "openalex_20260727T015213Z",
+    "searches": [
+      "\"chronic obstructive pulmonary disease\" \"computed tomography\"",
+      "COPD \"computed tomography\" artificial intelligence",
+      "COPD \"quantitative CT\"",
+      "COPD CT radiomics segmentation",
+      "emphysema CT airway machine learning"
+    ],
+    "max_records_per_query": 1000,
+    "locally_relevant_unique_records": 881
+  }
+}

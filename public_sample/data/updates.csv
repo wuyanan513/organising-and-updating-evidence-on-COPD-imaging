@@ -1,6 +1,0 @@
-scenario,incoming_records,findings_after,articles_after,rdf_triples_after,index_action,retrieval_check
-addition,1,3,3,60,rebuilt,PASS
-content_correction,1,2,2,45,rebuilt,PASS
-exclusion_after_rescreening,1,1,1,24,rebuilt,PASS
-unchanged_input,2,2,2,45,validated_reuse,PASS
-empty_input,0,2,2,45,validated_reuse,PASS

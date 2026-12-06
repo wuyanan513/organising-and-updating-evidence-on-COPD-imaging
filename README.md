@@ -1,16 +1,16 @@
-# A finding-level knowledge graph for organizing and updating COPD imaging evidence
+# COPD imaging evidence graph: coded analysis materials
 
-The [public sample](public_sample/README.md) contains selected records from the study and Python code for working with them. Nine CSV tables cover literature screening, graph findings, passage retrieval, question answering, sentence-level relation detection, structured fields, research proposals, reader tasks and graph updates. The graph excerpt links ten findings to their articles and evidence spans.
+These study-level materials support statistical reproduction from frozen identifiers, decisions, ratings or predictions. Use Python 3.12 and the dependencies in requirements.txt (NumPy 2.3.5 and pandas 3.0.1). Run `python run_checks.py --out ../analysis_results_local` from this directory. Each component explains its inputs, unit of analysis and scope.
 
-Run the public examples from the repository root with Python 3.10 or later:
+| Directory | What it supports |
+|---|---|
+| corpus_identifiers | Candidate records and source identifiers, article/finding/passage joins, and the acquisition queries. |
+| graph_builder | The graph writer used in the study and a constructed example of the article–finding–passage relationships. |
+| evidence_benchmarks | Recalculate ranked-passage and question-level metrics; paired answer comparisons; sentence classification; structured field ratings; and stored-assertion checks. |
+| reader_accuracy | Recalculate accuracy and intervals for the 40-reader comparison using grouped paired scores; the README distinguishes enumerated and Monte Carlo tests. |
+| topic_assessment | Ratings for the 36 distinct topics summarized as frequencies. A proposal selected by multiple methods contributes to each applicable method. |
+| update_checks | Frozen update and cache summaries, two actual release-management modules and a local success/failure test. |
+| figure_data | Weekly input counts and the source code for Figure 3, plus the statistical inputs to Figure 5. |
+| component_evaluation | Coded data and evaluation measures from the earlier development and independent components. |
 
-```sh
-python public_sample/code/analyse_sample.py --check
-python public_sample/code/analyse_sample.py
-```
-
-The commands run offline using the Python standard library. The [data dictionary](public_sample/DATA_DICTIONARY.md) describes how the examples were chosen and how to interpret the fields. The numbers printed by the example code describe the released subset.
-
-## Full-study documentation
-
-The repository's [analysis index](https://github.com/wuyanan513/organising-and-updating-evidence-on-COPD-imaging/blob/main/ANALYSIS_INDEX.md), [full-distribution data dictionary](https://github.com/wuyanan513/organising-and-updating-evidence-on-COPD-imaging/blob/main/DATA_DICTIONARY.md) and [model-run notes](https://github.com/wuyanan513/organising-and-updating-evidence-on-COPD-imaging/blob/main/MODEL_RUNS.md) describe the larger study. File paths in those documents and the root manifest refer to the full working distribution. The full corpus, item-level answer collections and individual reader trials are outside this public sample. The root `reproduce.py` entry point requires the full distribution.
+The companion examples package contains the ontology, eligibility rules and worked examples. The coded inputs allow the tests documented in each directory. End-to-end model training, regeneration of answer text, re-annotation of the source literature, and operation of a live literature service require additional inputs and separate evaluation.

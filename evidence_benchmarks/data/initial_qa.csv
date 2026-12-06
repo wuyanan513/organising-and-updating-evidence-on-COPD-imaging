@@ -1,0 +1,151 @@
+question,method,design_answerable,abstains,justified,correctness
+Q001,KG-Community GraphRAG,true,0,NA,1
+Q001,Vector RAG,true,0,NA,5
+Q001,bm25,true,0,NA,3
+Q001,graph,true,0,NA,2
+Q001,hybrid,true,0,NA,3
+Q002,KG-Community GraphRAG,true,1,1,5
+Q002,Vector RAG,true,1,1,5
+Q002,bm25,true,1,1,5
+Q002,graph,true,1,1,5
+Q002,hybrid,true,1,1,5
+Q003,KG-Community GraphRAG,true,1,1,5
+Q003,Vector RAG,true,1,1,5
+Q003,bm25,true,1,1,5
+Q003,graph,true,1,1,5
+Q003,hybrid,true,1,1,5
+Q004,KG-Community GraphRAG,true,0,NA,5
+Q004,Vector RAG,true,0,NA,5
+Q004,bm25,true,1,1,5
+Q004,graph,true,1,1,5
+Q004,hybrid,true,0,NA,2
+Q005,KG-Community GraphRAG,false,1,1,5
+Q005,Vector RAG,false,1,1,5
+Q005,bm25,false,1,1,5
+Q005,graph,false,1,1,4
+Q005,hybrid,false,1,1,5
+Q006,KG-Community GraphRAG,true,1,0,1
+Q006,Vector RAG,true,0,NA,5
+Q006,bm25,true,0,NA,4
+Q006,graph,true,1,1,5
+Q006,hybrid,true,0,NA,3
+Q007,KG-Community GraphRAG,true,0,NA,5
+Q007,Vector RAG,true,0,NA,4
+Q007,bm25,true,0,NA,4
+Q007,graph,true,0,NA,3
+Q007,hybrid,true,0,NA,5
+Q008,KG-Community GraphRAG,true,0,NA,4
+Q008,Vector RAG,true,0,NA,4
+Q008,bm25,true,0,NA,1
+Q008,graph,true,0,NA,5
+Q008,hybrid,true,0,NA,1
+Q009,KG-Community GraphRAG,true,0,NA,5
+Q009,Vector RAG,true,0,NA,4
+Q009,bm25,true,1,0,1
+Q009,graph,true,1,0,2
+Q009,hybrid,true,0,NA,3
+Q010,KG-Community GraphRAG,true,0,NA,5
+Q010,Vector RAG,true,0,NA,5
+Q010,bm25,true,0,NA,2
+Q010,graph,true,0,NA,5
+Q010,hybrid,true,0,NA,2
+Q011,KG-Community GraphRAG,true,0,NA,5
+Q011,Vector RAG,true,0,NA,4
+Q011,bm25,true,1,1,4
+Q011,graph,true,0,NA,5
+Q011,hybrid,true,1,1,5
+Q012,KG-Community GraphRAG,true,0,NA,3
+Q012,Vector RAG,true,0,NA,5
+Q012,bm25,true,1,1,5
+Q012,graph,true,1,0,2
+Q012,hybrid,true,1,1,5
+Q013,KG-Community GraphRAG,true,0,NA,4
+Q013,Vector RAG,true,1,0,2
+Q013,bm25,true,0,NA,1
+Q013,graph,true,1,1,5
+Q013,hybrid,true,0,NA,1
+Q014,KG-Community GraphRAG,true,0,NA,3
+Q014,Vector RAG,true,0,NA,3
+Q014,bm25,true,0,NA,5
+Q014,graph,true,0,NA,5
+Q014,hybrid,true,0,NA,5
+Q015,KG-Community GraphRAG,true,1,1,3
+Q015,Vector RAG,true,0,NA,3
+Q015,bm25,true,1,1,5
+Q015,graph,true,1,1,5
+Q015,hybrid,true,1,1,5
+Q016,KG-Community GraphRAG,true,1,1,5
+Q016,Vector RAG,true,1,1,5
+Q016,bm25,true,1,1,5
+Q016,graph,true,0,NA,2
+Q016,hybrid,true,0,NA,2
+Q017,KG-Community GraphRAG,true,0,NA,2
+Q017,Vector RAG,true,0,NA,4
+Q017,bm25,true,1,1,5
+Q017,graph,true,1,1,5
+Q017,hybrid,true,0,NA,3
+Q018,KG-Community GraphRAG,true,0,NA,3
+Q018,Vector RAG,true,1,0,2
+Q018,bm25,true,0,NA,3
+Q018,graph,true,0,NA,2
+Q018,hybrid,true,0,NA,3
+Q019,KG-Community GraphRAG,true,0,NA,3
+Q019,Vector RAG,true,0,NA,3
+Q019,bm25,true,0,NA,4
+Q019,graph,true,1,0,2
+Q019,hybrid,true,0,NA,2
+Q020,KG-Community GraphRAG,true,0,NA,3
+Q020,Vector RAG,true,0,NA,3
+Q020,bm25,true,0,NA,1
+Q020,graph,true,1,0,3
+Q020,hybrid,true,0,NA,3
+Q021,KG-Community GraphRAG,true,0,NA,3
+Q021,Vector RAG,true,1,0,3
+Q021,bm25,true,0,NA,3
+Q021,graph,true,1,0,2
+Q021,hybrid,true,0,NA,3
+Q022,KG-Community GraphRAG,true,0,NA,4
+Q022,Vector RAG,true,0,NA,4
+Q022,bm25,true,0,NA,2
+Q022,graph,true,1,1,5
+Q022,hybrid,true,0,NA,2
+Q023,KG-Community GraphRAG,true,0,NA,1
+Q023,Vector RAG,true,1,0,3
+Q023,bm25,true,0,NA,3
+Q023,graph,true,1,1,5
+Q023,hybrid,true,0,NA,3
+Q024,KG-Community GraphRAG,true,1,1,5
+Q024,Vector RAG,true,1,1,5
+Q024,bm25,true,1,1,5
+Q024,graph,true,1,1,5
+Q024,hybrid,true,1,1,5
+Q025,KG-Community GraphRAG,true,1,1,5
+Q025,Vector RAG,true,1,1,5
+Q025,bm25,true,0,NA,2
+Q025,graph,true,1,1,5
+Q025,hybrid,true,0,NA,2
+Q026,KG-Community GraphRAG,true,1,1,5
+Q026,Vector RAG,true,1,1,5
+Q026,bm25,true,1,1,5
+Q026,graph,true,1,0,2
+Q026,hybrid,true,1,1,5
+Q027,KG-Community GraphRAG,true,1,1,5
+Q027,Vector RAG,true,1,1,5
+Q027,bm25,true,1,1,5
+Q027,graph,true,1,1,5
+Q027,hybrid,true,0,NA,1
+Q028,KG-Community GraphRAG,false,1,1,5
+Q028,Vector RAG,false,1,1,5
+Q028,bm25,false,1,1,5
+Q028,graph,false,1,1,5
+Q028,hybrid,false,1,1,4
+Q029,KG-Community GraphRAG,false,1,1,5
+Q029,Vector RAG,false,1,1,5
+Q029,bm25,false,1,1,4
+Q029,graph,false,1,1,5
+Q029,hybrid,false,1,1,4
+Q030,KG-Community GraphRAG,false,1,1,5
+Q030,Vector RAG,false,1,1,5
+Q030,bm25,false,1,1,5
+Q030,graph,false,1,1,4
+Q030,hybrid,false,1,1,5

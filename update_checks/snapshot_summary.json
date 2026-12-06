@@ -1,0 +1,110 @@
+{
+  "snapshots": [
+    {
+      "case": "baseline",
+      "articles": 2,
+      "findings": 2,
+      "rdf_triples": 45,
+      "vector_rows": 2,
+      "community_rows": 2,
+      "embedding_rows": 2,
+      "embedding_columns": 768,
+      "embedding_digest": "4d655a31c3f2fd7e479af1fd7e3ca8cd7dd13f585120d7afc8896aea3c809789"
+    },
+    {
+      "case": "new",
+      "articles": 3,
+      "findings": 3,
+      "rdf_triples": 60,
+      "vector_rows": 3,
+      "community_rows": 3,
+      "embedding_rows": 3,
+      "embedding_columns": 768,
+      "embedding_digest": "0ccd86f69c80c9baa1e3fdbd3459d2866e2877220ca0dcbab8cbbb6ab6440ea1"
+    },
+    {
+      "case": "modified",
+      "articles": 2,
+      "findings": 2,
+      "rdf_triples": 45,
+      "vector_rows": 2,
+      "community_rows": 2,
+      "embedding_rows": 2,
+      "embedding_columns": 768,
+      "embedding_digest": "35bd0471cdabf025ec433bd2049684df03e7be1220351b6831aed6819a94b16b"
+    },
+    {
+      "case": "excluded",
+      "articles": 1,
+      "findings": 1,
+      "rdf_triples": 24,
+      "vector_rows": 1,
+      "community_rows": 1,
+      "embedding_rows": 1,
+      "embedding_columns": 768,
+      "embedding_digest": "c28e34a33d37025699e5f6315307aa6771edab8590b1cfac37da8d181e944f1f"
+    },
+    {
+      "case": "unchanged",
+      "articles": 2,
+      "findings": 2,
+      "rdf_triples": 45,
+      "vector_rows": 2,
+      "community_rows": 2,
+      "embedding_rows": 2,
+      "embedding_columns": 768,
+      "embedding_digest": "4d655a31c3f2fd7e479af1fd7e3ca8cd7dd13f585120d7afc8896aea3c809789"
+    },
+    {
+      "case": "no_incoming",
+      "articles": 2,
+      "findings": 2,
+      "rdf_triples": 45,
+      "vector_rows": 2,
+      "community_rows": 2,
+      "embedding_rows": 2,
+      "embedding_columns": 768,
+      "embedding_digest": "4d655a31c3f2fd7e479af1fd7e3ca8cd7dd13f585120d7afc8896aea3c809789"
+    },
+    {
+      "case": "current_snapshot",
+      "articles": 6074,
+      "findings": 5933,
+      "rdf_triples": 89236,
+      "vector_rows": 10,
+      "community_rows": 10,
+      "embedding_rows": 5933,
+      "embedding_columns": 768,
+      "embedding_digest": "225cbc1fdf081712120f78a9c3a31fe116b14a28568767321b0785cb041f52b4"
+    }
+  ],
+  "failure_injections": [
+    {
+      "phase": "after_rdf",
+      "failed_release_not_published": true,
+      "previous_pointer_and_source_unchanged": true,
+      "neural_executed": false
+    },
+    {
+      "phase": "after_index",
+      "failed_release_not_published": true,
+      "previous_pointer_and_source_unchanged": true,
+      "neural_executed": true
+    }
+  ],
+  "answer_cache_checks": {
+    "fresh_output_generated": true,
+    "identical_inputs_reused_without_generator_call": true,
+    "source_text_change_rejected": true,
+    "question_change_rejected": true,
+    "rank_change_rejected": true,
+    "rag_answer_system.txt_change_rejected": true,
+    "model.bin_change_rejected": true,
+    "generation_setting_change_rejected": true,
+    "answer_corruption_rejected": true,
+    "unversioned_answer_rejected": true,
+    "fresh_generation_directory_allowed": true
+  },
+  "automatic_retraction": false,
+  "answer_model_called": false
+}
